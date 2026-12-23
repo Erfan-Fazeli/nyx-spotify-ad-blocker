@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nyx Spotify Ad Blocker</title>
+<style>
+  body { width: 240px; margin: 0; padding: 16px; background: #0f172a; color: #f8fafc; font-family: system-ui, sans-serif; text-align: center; }
+  img { width: 48px; height: 48px; margin-bottom: 8px; }
+  h1 { margin: 0 0 4px; font-size: 1.05rem; color: #34d399; }
+  p { margin: 0 0 14px; font-size: 0.8rem; color: #94a3b8; }
+  button { width: 100%; padding: 10px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; color: #fff; }
+  button.on { background: #059669; }
+  button.off { background: #b91c1c; }
+</style>
+</head>
+<body>
+  <img src="icons/icon.svg" alt="Nyx Spotify Ad Blocker">
+  <h1>Nyx Spotify Ad Blocker</h1>
+  <p id="status">Active</p>
+
+  <button id="toggle" class="on">Pause</button>
+  <script src="popup.js"></script>
+</body>
+</html>

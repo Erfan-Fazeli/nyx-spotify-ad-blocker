@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": { "extensionPath": "/silence.mp3" }
+    },
+    "condition": {
+      "urlFilter": "||adstudio-assets.scdn.co/mp3/",
+      "resourceTypes": ["media", "xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": { "extensionPath": "/silence.mp3" }
+    },
+    "condition": {
+      "urlFilter": "/mp3-ad/",
+      "resourceTypes": ["media", "xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": { "extensionPath": "/silence.mp3" }
+    },
+    "condition": {
+      "urlFilter": "/audio-ad/",
+      "resourceTypes": ["media", "xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "requestDomains": ["ads.spotify.com"],
+      "resourceTypes": ["image", "script", "stylesheet", "xmlhttprequest", "ping", "other"]
+    }
+  }
+]

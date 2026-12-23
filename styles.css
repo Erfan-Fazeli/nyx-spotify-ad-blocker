@@ -1,0 +1,7 @@
+[data-testid="ad-slot-container"],
+[data-testid="billboard-ad"],
+[data-testid="hpto-parent-container"],
+button[data-testid="upgrade-button"],
+div[data-testid="leaderboard-ad"] {
+  display: none !important;
+}
